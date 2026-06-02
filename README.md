@@ -6,7 +6,7 @@
 
 ## 🚀 Live Demo
 
-**[→ Open FactGuard App](https://your-app.streamlit.app)** ← *(replace after deployment)*
+**[→ Open FactGuard App](https://afactguard.streamlit.app/)**
 
 ---
 
